@@ -3,7 +3,7 @@
 * POL Core
 * * TBA
 * POL EScript
-* * Modules
+* * [Modules](../eScript-Modules)
 * * Documentation
 * * Tutorials and Guides
 
