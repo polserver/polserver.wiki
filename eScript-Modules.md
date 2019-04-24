@@ -9,7 +9,7 @@ The files are commonly stored within the Scripts/Modules folder and locations ar
 * Boat
 * CfgFile
 * CliLoc
-* DataFile
+* [DataFile](../Datafile-Module)
 * File
 * Guild
 * Http
