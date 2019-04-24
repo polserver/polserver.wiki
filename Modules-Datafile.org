@@ -1,0 +1,62 @@
+* Datafile Module
+** Description:
+Functions to access generic data files.
+** Contants:
+#+BEGIN_EXAMPLE
+// OpenDataFile flags:
+// can specify only one of the following:
+const DF_KEYTYPE_STRING       := 0x00; // default
+const DF_KEYTYPE_INTEGER      := 0x01;
+#+END_EXAMPLE
+** Functions:
+
+#+BEGIN_QUOTE
+
+*** CreateDataFile( filespec, flags := DF_KEYTYPE_STRING )
+
+*Parameters:*
+
+|Name|Type|
+|---|---|
+|filespec|String|
+|flags|Integer|
+
+*Explanation:*
+
+Creates a new data file.
+filespec is in normal package descriptor format. 'filename' or '::filename' will create the new data file /data/ds/filename. ':pkgname:filename' will create /data/ds/pkgname/filename.
+flags specifies if the keys of the new datafile are strings OR integers.
+
+*Return values:*
+
+DataFile Reference. See the DataFile object documentation.
+
+*Errors:*
+
++ "Error in descriptor"
++ "An exception occurred"
++ "Invalid parameter type"
+
+*Related:*
+
+Datafile
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+
+*** ListDataFiles( )
+*Explanation:*
+
+Returns an array of structs containing:
+.pkg - name of the package the datafile belongs to
+.name - name of the file
+.descriptor - :pkg:name
+
+*Return values:*
+
+Array of Structs
+
+*Related:*
+
+Datafile
+#+END_QUOTE
